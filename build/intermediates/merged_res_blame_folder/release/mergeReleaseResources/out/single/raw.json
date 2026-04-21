@@ -1,0 +1,6 @@
+[
+    {
+        "merged": "com.safaricom.mxl.sdk.mxl-sdk-release-32:/raw/firebase_common_keep.xml",
+        "source": "com.safaricom.mxl.sdk.mxl-sdk-firebase-common-21.0.0-4:/raw/firebase_common_keep.xml"
+    }
+]
